@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "aind-ephys-transformation"
 description = "Repository to manage transformation of ephys data"
 license = {text = "MIT"}
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 authors = [
     {name = "Allen Institute for Neural Dynamics"}
 ]
@@ -18,7 +18,7 @@ dynamic = ["version"]
 
 dependencies = [
     'aind-data-transformation>=0.0.18',
-    'spikeinterface[full]>=0.105.5',
+    'spikeinterface[full]>=0.105.5,<0.106.0',
     'probeinterface>=0.4.2',
     'neo>=0.14.6',
     'wavpack-numcodecs>=0.3.3',
