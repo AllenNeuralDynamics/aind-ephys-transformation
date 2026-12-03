@@ -1,4 +1,4 @@
-FROM python:3.10-bullseye
+FROM python:3.12-bullseye
 WORKDIR /app
 ADD src ./src
 ADD pyproject.toml .

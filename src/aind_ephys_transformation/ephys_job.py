@@ -667,7 +667,7 @@ class EphysCompressionJob(GenericEtl[EphysJobSettings]):
         harp_indices = np.searchsorted(
             clock_data, harp_df["Value.Clock"].values.astype(np.uint64)
         )
-        harp_times_s = harp_df["Seconds"].values
+        harp_times_s = harp_df["Value.HarpTime"].values
 
         # Create an array to hold the synced timestamps
         timestamps = np.zeros(len(clock_data), dtype=np.float64)
