@@ -18,13 +18,11 @@ dynamic = ["version"]
 
 dependencies = [
     'aind-data-transformation>=0.0.18',
-    'spikeinterface[full]>=0.105.5,<0.106.0',
-    'probeinterface>=0.4.2',
-    'neo>=0.14.6',
+    'spikeinterface[full]>=0.106.0',
     'wavpack-numcodecs>=0.3.3',
     's3fs',
     'python-json-logger',
-    'PyYAML'
+    'PyYAML',
 ]
 
 [project.optional-dependencies]
@@ -46,7 +44,7 @@ version = {attr = "aind_ephys_transformation.__version__"}
 
 [tool.black]
 line-length = 79
-target_version = ['py39']
+target_version = ['py311']
 exclude = '''
 
 (
